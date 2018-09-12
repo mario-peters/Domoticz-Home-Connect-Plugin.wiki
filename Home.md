@@ -46,7 +46,7 @@ Because I'm running Domoticz on my Synology, I have to do some extra installatio
    * sudo chgrp -R 1000 Home-Connect
 * (Re)start Domoticz
 
-##Eyes4detail
+## Eyes4detail
 This feature is introduces since version v1.0.2. It shows icons depending on the program progress.
 * First you have to create the following images finish.gif, rinse.gif, clean.gif, shine.gif and dry.gif. The size of the images must be 48px X 48px.
 * If you want to show a Home Connect icon instead of text48.png (default image of a "Text"-device), then create a icon "Home-Connect.png" (size: 48px X 48px). This icon will be shown is the name of the plugin contains "Dish". So don't change the name of the plugin in the Domoticz interface.
