@@ -21,7 +21,8 @@ Currently the following Home Connect scopes ([API Home Connect](https://develope
 * Install the plugin in Domoticz and make sure that the firewall of the underlying OS allows the configured port.
 * Go to the "Plugin" directory in Domoticz and open the "Domoticz-Home-Connect-Plugin" directory.
 * make a copy of the homeconnectSSE.sh file and name it after your device (for example homeconnectSSE_Dishwasher.sh).
-* edit this new file and change the <...> in the following lines: 
+* edit this new file and change the <...> in the following lines:
+* * yg 
 > DEVICE_NAME=<Dishwasher or Washer\>
 > DOMOTICZ_IP= <IP address of Domoticz\>
 > DOMOTICZ_PORT= <port of hardware config in Domoticz\>
