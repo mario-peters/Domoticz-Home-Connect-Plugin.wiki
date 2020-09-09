@@ -13,6 +13,7 @@ Currently the following Home Connect scopes ([API Home Connect](https://develope
 * Password. This is the password which you use in the Home Connect app
 * Port. This is the port on which the httplistener will listen for commands from the homeconnectSSE.sh script
 * Scope. This is the scope of the devices according to the Home Connect API (see Features for supported scopes)
+* Custom icons. Option for choosing custom icons. Default is False.
 
 # Installation
 ## Default installation
