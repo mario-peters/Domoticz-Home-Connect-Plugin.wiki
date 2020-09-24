@@ -7,6 +7,7 @@ This plugin makes it possible to monitor Home Connect devices in Domoticz.
 Currently the following Home Connect scopes ([API Home Connect](https://developer.home-connect.com/docs/authorization/scope)) are supported
 * Dishwasher-Monitor
 * Washer-Monitor
+* Oven-Monitor
 
 # Configuration
 * Username. This is the username which you use in the Home Connect app
