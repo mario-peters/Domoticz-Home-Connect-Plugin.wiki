@@ -17,6 +17,7 @@ Currently the following Home Connect scopes ([API Home Connect](https://develope
 * Scope. This is the scope of the devices according to the Home Connect API (see Features for supported scopes)
 * Custom icons. Option for choosing custom icons. Default is False.
 * Client ID. Client ID of the on the Home Connect developer website registered application.
+* Device E-number. Unique E-number of Siemens/Bosch Device.
 
 # Installation
 ## Default installation
@@ -28,7 +29,7 @@ Currently the following Home Connect scopes ([API Home Connect](https://develope
 ** Client Secret Always Required = No
 * Clone this Github project directly in the plugin directory of Domoticz. Make sure the rights of the files are correct for the Domotica-user.
 * (Re)Start Domoticz.
-* Install the plugin in Domoticz and make sure that the firewall of the underlying OS allows the configured port. Configure the Client ID which you created during the registration of the application in your developer Home Connect account.
+* Install the plugin in Domoticz and make sure that the firewall of the underlying OS allows the configured port. Configure the Client ID which you created during the registration of the application in your developer Home Connect account. You can find the E-number on the physical Siemens device. The E-number is optional in v.3.1.1. for migrating from v.3.1.0. It will be required in newer versions.
 * Go to the "Plugin" directory in Domoticz and open the "Domoticz-Home-Connect-Plugin" directory.
 * make a copy of the homeconnectSSE.sh file and name it after your device (for example homeconnectSSE_Dishwasher.sh).
 * edit this new file and change the <...> in the following lines:
