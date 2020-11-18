@@ -18,7 +18,7 @@ Currently the following Home Connect scopes ([API Home Connect](https://develope
 * Scope. This is the scope of the devices according to the Home Connect API (see Features for supported scopes)
 * Custom icons. Option for choosing custom icons. Default is False.
 * Client ID. Client ID of the on the Home Connect developer website registered application.
-* Device E-number. Unique E-number of Siemens/Bosch Device.
+* Device E-number. Unique E-number of Siemens/Bosch device.
 
 # Installation
 ## Default installation
